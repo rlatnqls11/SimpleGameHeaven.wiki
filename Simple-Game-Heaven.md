@@ -33,3 +33,11 @@
    - 음악 볼륨 up/down 및 on/off
    - 1인용 2인용 게임 선택 기능
 -----
+
+## 2. fork
+### 2.1  1인용
+   - Quiz Game : https://github.com/techwithtim/Simple-Game.git
+   - Avoid Game : https://github.com/backtothefuture3030/AvoidGame.git
+### 2.2  2인용
+   - Omok Game : https://github.com/narvik37/omok.git
+   - Chess Game : https://github.com/PetruMicu/PythonChess.git
