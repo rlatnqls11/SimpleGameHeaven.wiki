@@ -41,3 +41,11 @@
 ### 2.2  2인용
    - Omok Game : https://github.com/narvik37/omok.git
    - Chess Game : https://github.com/PetruMicu/PythonChess.git
+-----
+
+## 3. 노래 출처
+Mountain Trials by Joshua McLean | http://mrjoshuamclean.com
+
+Music promoted by https://www.mewpot.com
+
+CC BY-SA 4.0 | https://creativecommons.org/licenses/by-sa/4.0/
